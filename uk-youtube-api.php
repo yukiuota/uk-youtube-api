@@ -1,11 +1,11 @@
 <?php
 /**
  * Plugin Name: UK YouTube API Plugin
- * Plugin URI: https://github.com/yourusername/uk-youtube-api
+ * Plugin URI: https://github.com/yukiuota/uk-youtube-api
  * Description: YouTube Data API v3を使用してYouTube動画の情報を取得・表示するためのプラグインです。サムネイル表示、動画埋め込み、動画時間取得などの機能を提供します。
  * Version: 1.0.0
- * Author: Your Name
- * Author URI: https://yourwebsite.com
+ * Author: Yuki Uota
+ * Author URI: https://github.com/yukiuota
  * License: GPL v2 or later
  * License URI: https://www.gnu.org/licenses/gpl-2.0.html
  * Text Domain: uk-youtube-api
