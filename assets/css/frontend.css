@@ -1,0 +1,132 @@
+/**
+ * UK YouTube API Plugin - Frontend Styles
+ */
+
+/* YouTube動画コンテナ */
+.youtube-video-container {
+    position: relative;
+    margin: 1em 0;
+}
+
+/* レスポンシブ対応 */
+.youtube-video-container.youtube-responsive {
+    position: relative;
+    padding-bottom: 56.25%; /* 16:9のアスペクト比 */
+    height: 0;
+    overflow: hidden;
+}
+
+.youtube-video-container.youtube-responsive iframe {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+}
+
+/* YouTube情報表示 */
+.youtube-info {
+    margin: 1em 0;
+    padding: 0.5em;
+    background-color: #f9f9f9;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+}
+
+.youtube-info ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.youtube-info li {
+    margin: 0.25em 0;
+    padding: 0;
+}
+
+.youtube-info span {
+    display: inline-block;
+    margin-right: 0.5em;
+}
+
+/* 各情報項目のスタイル */
+.youtube-title {
+    font-weight: bold;
+    color: #333;
+}
+
+.youtube-duration {
+    color: #666;
+}
+
+.youtube-views {
+    color: #888;
+}
+
+.youtube-likes {
+    color: #4CAF50;
+}
+
+.youtube-comments {
+    color: #2196F3;
+}
+
+.youtube-channel {
+    color: #FF5722;
+}
+
+.youtube-published {
+    color: #9E9E9E;
+    font-size: 0.9em;
+}
+
+/* サムネイル画像 */
+.youtube-thumbnail {
+    max-width: 100%;
+    height: auto;
+    border-radius: 4px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    transition: transform 0.2s ease;
+}
+
+.youtube-thumbnail:hover {
+    transform: scale(1.02);
+}
+
+/* ダークモード対応 */
+@media (prefers-color-scheme: dark) {
+    .youtube-info {
+        background-color: #2a2a2a;
+        border-color: #444;
+        color: #fff;
+    }
+    
+    .youtube-title {
+        color: #fff;
+    }
+    
+    .youtube-duration {
+        color: #ccc;
+    }
+    
+    .youtube-views {
+        color: #aaa;
+    }
+}
+
+/* モバイル対応 */
+@media (max-width: 768px) {
+    .youtube-video-container {
+        margin: 0.5em 0;
+    }
+    
+    .youtube-info {
+        padding: 0.75em;
+        font-size: 0.9em;
+    }
+    
+    .youtube-info span {
+        display: block;
+        margin: 0.25em 0;
+    }
+}

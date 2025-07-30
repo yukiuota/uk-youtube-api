@@ -1,0 +1,108 @@
+/**
+ * UK YouTube API Plugin - Admin Styles
+ */
+
+/* 設定ページのスタイル */
+.youtube-api-settings .form-table th {
+    width: 200px;
+}
+
+.youtube-api-settings .regular-text {
+    width: 400px;
+}
+
+/* API テストボタン */
+#test-api-key {
+    margin-left: 10px;
+}
+
+#api-test-result {
+    max-width: 600px;
+}
+
+#api-test-result .notice {
+    margin: 5px 0;
+    padding: 8px 12px;
+}
+
+/* キャッシュクリアボタン */
+#clear-youtube-cache {
+    margin-top: 10px;
+}
+
+#cache-clear-result {
+    max-width: 600px;
+}
+
+/* 使用方法カード */
+.youtube-usage-card {
+    background: #fff;
+    border: 1px solid #ccd0d4;
+    border-radius: 4px;
+    padding: 20px;
+    margin-top: 20px;
+    max-width: 800px;
+}
+
+.youtube-usage-card h2 {
+    margin-top: 0;
+    color: #23282d;
+}
+
+.youtube-usage-card h3 {
+    color: #1d2327;
+    border-bottom: 1px solid #ddd;
+    padding-bottom: 5px;
+}
+
+.youtube-usage-card pre {
+    background: #f6f7f7;
+    border: 1px solid #ddd;
+    border-radius: 3px;
+    padding: 10px;
+    margin: 10px 0;
+    font-family: 'Monaco', 'Consolas', monospace;
+    font-size: 12px;
+    line-height: 1.4;
+    overflow-x: auto;
+}
+
+.youtube-usage-card ol {
+    padding-left: 20px;
+}
+
+.youtube-usage-card ol li {
+    margin-bottom: 8px;
+}
+
+/* 成功・エラーメッセージ */
+.youtube-success {
+    color: #46b450;
+}
+
+.youtube-error {
+    color: #d63638;
+}
+
+.youtube-warning {
+    color: #dba617;
+}
+
+/* レスポンシブ対応 */
+@media (max-width: 768px) {
+    .youtube-usage-card {
+        padding: 15px;
+        margin: 15px 0;
+    }
+    
+    .youtube-api-settings .regular-text {
+        width: 100%;
+        max-width: 400px;
+    }
+    
+    #test-api-key {
+        margin-left: 0;
+        margin-top: 10px;
+        display: block;
+    }
+}
